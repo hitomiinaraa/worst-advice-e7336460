@@ -7,6 +7,7 @@
 // Gravy is the perfect prop because it belongs at a feast,
 // not next to paperwork, reminders, and awkward smiles.
 // Keep the line tight, let the image land, and stop.
+// A borrowed sentence can collect interest for years.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = "\"Lend him the money, he's family\" — now Thanksgiving has a collections department, and it's me, passing the gravy and a payment plan.";
